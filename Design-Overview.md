@@ -32,10 +32,15 @@ When creating a new WebService component, you can implement the OnOpen, OnClose,
 
 ### AR-Environment
 
-This is the 3D scene of the HoloLen unity project. It contains the User Interface elements that can be displayed to the user. It also defines the gestures and animations that are accessible by client applications.
+This is the 3D scene of the HoloLens unity project. It contains the User Interface elements that can be displayed to the user. It also defines the gestures and animations that are accessible by client applications.
+
+At this stage, gestures are defined by implementing the [IGesture](https://github.com/mbatc/AR-ADS-Interface/blob/UnityClientApplication/UnityProject/Assets/ADS-Simulator/Scripts/Gestures/IGesture.cs) interface and attaching them to a GameObject in the scene. This involves implementing an `Activate` and `Deactivate` function. These methods are called by the [Gesture Web Service](https://github.com/mbatc/AR-ADS-Interface/blob/UnityClientApplication/UnityProject/Assets/ADS-Simulator/Scripts/Web/Services/WebService_Gesture.cs) when a Client starts or stops a gesture. This approach allows any desired behaviour to be implemented in the Activate function through Unity's C# scripting API.
+
+The [Gesture Web Service](https://github.com/mbatc/AR-ADS-Interface/blob/UnityClientApplication/UnityProject/Assets/ADS-Simulator/Scripts/Web/Services/WebService_Gesture.cs) has a reference to a GameObject in the scene that represents the gesture list.
 
 ## Client
 
 ### Client Application
 
+The client application can be an external piece of software that communicates with the HoloLens via the Web Server to manipulate the AR Environment. For this project, we are developing a Unity application that uses the [Leap Motion Controller](https://www.ultraleap.com/product/leap-motion-controller/) to recognize hand gestures, and these gestures then send signals to the HoloLens to activate parts of the holographic User Interface.
 
