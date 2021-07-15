@@ -1,6 +1,6 @@
 ## Overview
 
-This project is being developed to run on the HoloLens using Unity. It consists of a single server application and one or more clients applications. The server application runs on the HoloLens and exposes an interface to be used by the clients to manipulate the AR environment.
+This project is being developed to run on the HoloLens using Unity. It consists of a single server application and one or more clients applications. The server application runs on the HoloLens and exposes an interface to be used by one or more client applications to manipulate the AR environment.
 
 <p align="center">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/WikiAssets/Docs/img/Overview-System.png" width="50%"/>
@@ -8,9 +8,17 @@ This project is being developed to run on the HoloLens using Unity. It consists 
 
 ### Gesture/Animation Library
 
+TODO: Describe implementation and purpose
+
+TODO: Add a page to the Wiki that contains all available gestures.
+
 ## HoloLens
 
 ### Web Server
+
+The Web Server is made up of a collection of Web Services. Each Web Service can add custom behaviour to the server. This design makes the Web Server modular and flexible.
+
+This diagram outlines the general structure of the Web Server component.
 
 <p align="center">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/WikiAssets/Docs/img/Overview-Web-Server.png" width="50%"/>
@@ -37,6 +45,16 @@ This is the 3D scene of the HoloLens unity project. It contains the User Interfa
 At this stage, gestures are defined by implementing the [IGesture](https://github.com/mbatc/AR-ADS-Interface/blob/UnityClientApplication/UnityProject/Assets/ADS-Simulator/Scripts/Gestures/IGesture.cs) interface and attaching them to a GameObject in the scene. This involves implementing an `Activate` and `Deactivate` function. These methods are called by the [Gesture Web Service](https://github.com/mbatc/AR-ADS-Interface/blob/UnityClientApplication/UnityProject/Assets/ADS-Simulator/Scripts/Web/Services/WebService_Gesture.cs) when a Client starts or stops a gesture. This approach allows any desired behaviour to be implemented in the Activate function through Unity's C# scripting API. A basic example of this can be seen in the [Blinker Gesture](https://github.com/mbatc/AR-ADS-Interface/blob/UnityClientApplication/UnityProject/Assets/ADS-Simulator/Scripts/Gestures/BlinkerGesture.cs) script.
 
 The [Gesture Web Service](https://github.com/mbatc/AR-ADS-Interface/blob/UnityClientApplication/UnityProject/Assets/ADS-Simulator/Scripts/Web/Services/WebService_Gesture.cs) has a reference to a GameObject in the scene that represents the gesture list.
+
+<p align="center">
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/WikiAssets/Docs/img/Overview-Gesture-WebService.PNG" width="50%"/>
+</p>
+
+Gestures can be added to the Web Service by adding children to this GameObject, that have a component which implements IGesture interface, as described earlier.
+
+<p align="center">
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/WikiAssets/Docs/img/Overview-Gesture-List-Gameobject.PNG" width="50%"/>
+</p>
 
 ## Client
 
