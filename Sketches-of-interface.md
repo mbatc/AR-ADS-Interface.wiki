@@ -1,5 +1,7 @@
 Here are some sketches that showcase what the application looks like. 
 
+## Main Sketches
+
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%201.png" width="40%"/>
 </p> This sketch shows the main interface of the application as the vehicles self-drives itself to have the passenger wearing the headset feel more comfortable while in an automated vehicle.  
@@ -15,7 +17,9 @@ Here are some sketches that showcase what the application looks like.
 
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%207.png" width="40%"/>
-</p> This sketches showcases a piece of scenery shown in the CARRS-Q simulator where there was part of a beach and railings near it, so I tried replicating this to see how it looked, when I thought that the application would be used in conjunction with eh simulator. 
+</p> This sketches showcases a piece of scenery shown in the CARRS-Q simulator where there was part of a beach and railings near it, so I tried replicating this to see how it looked, when I thought that the application would be used in conjunction with the simulator. 
+
+## Glow Sketches
 
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2011.png" width="40%"/>
@@ -56,6 +60,8 @@ Here are some sketches that showcase what the application looks like.
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2020.png" width="40%"/>
 </p> Go Glow. 
+
+## Detection Sketches
  
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2023.png" width="40%"/>
