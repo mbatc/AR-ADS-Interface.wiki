@@ -83,6 +83,25 @@ Here are some sketches that showcase what the application looks like.
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2030.png" width="40%"/>
 </p> Close car detection. 
 
+## Traffic Light Sketches
+ 
+<p align="left">
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2031.png" width="40%"/>
+</p> Traffic Light, a model to be used for showing that the gestures are recognised so the passenger knows what is going on. 
+ 
+<p align="left">
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2032.png" width="40%"/>
+</p> Traffic Light Roundabout Turn, go/U-turn gesture. 
+ 
+<p align="left">
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2033.png" width="40%"/>
+</p> Traffic Light Warning, obstacle in the way, preparing to stop. 
+ 
+<p align="left">
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2034.png" width="40%"/>
+</p> Traffic Light Stop, stop gesture. 
+
+
 <br />
 <br />
 
