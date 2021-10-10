@@ -101,6 +101,11 @@ Here are some sketches that showcase what the application looks like.
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2034.png" width="40%"/>
 </p> Traffic Light Stop, stop gesture. 
 
+## X-Wing Sketches
+ 
+<p align="left">
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2051.png" width="40%"/>
+</p> 
 
 <br />
 <br />
