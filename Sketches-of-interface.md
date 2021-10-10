@@ -23,19 +23,19 @@ Here are some sketches that showcase what the application looks like.
 
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2011.png" width="40%"/>
-</p> Left turn sketch again, which leads to. 
+</p> Left turn sketch again, which leads to 
  
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2012.png" width="40%"/>
-</p> Wheel Glow to showcase turning effect. 
+</p> a yellow wheel glow to showcase turning effect. 
  
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2013.png" width="40%"/>
-</p> Wheel Glow the left turn. 
+</p> Wheel Glow during a left turn. 
  
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2014.png" width="40%"/>
-</p> Wheel Grow after the turn. 
+</p> Wheel Grow after the left turn. 
  
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2015.png" width="40%"/>
