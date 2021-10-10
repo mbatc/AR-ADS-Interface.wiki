@@ -41,6 +41,34 @@ Here are some sketches that showcase what the application looks like.
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2016.png" width="40%"/>
 </p> Wheel and light Glow for the right turn. 
 
+<p align="left">
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2017.png" width="40%"/>
+</p> Right Turn Glow. 
+ 
+<p align="left">
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2018.png" width="40%"/>
+</p> Left Turn Glow. 
+ 
+<p align="left">
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2019.png" width="40%"/>
+</p> Stop Glow. 
+ 
+<p align="left">
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2020.png" width="40%"/>
+</p> Go Glow. 
+ 
+<p align="left">
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2023.png" width="40%"/>
+</p> Obstacle detection, if the obstacle is in the middle of the application’s view, a circle will be around it. 
+ 
+<p align="left">
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2024.png" width="40%"/>
+</p> Obstacle detection, if the obstacle is left or right of the application’s view, a rectangle will be around it. 
+ 
+<p align="left">
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2025.png" width="40%"/>
+</p> Obstacle detection, if the obstacle far away, the rectangle/circle will shrink.  
+
 
 <br />
 <br />
