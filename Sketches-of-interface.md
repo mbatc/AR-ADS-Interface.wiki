@@ -5,5 +5,6 @@ Here are some sketches that showcase what the application looks like.
 </p> This sketch shows the main interface of the application as the vehicles self-drives itself to have the passenger wearing the headset feel more comfortable while in an automated vehicle.  
 
 <br />
+<br />
 
 Sketches done by Matthew Civitarese. 
