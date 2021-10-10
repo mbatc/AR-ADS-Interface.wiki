@@ -2,25 +2,45 @@ Here are some sketches that showcase what the application looks like.
 
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%201.png" width="40%"/>
-</p> 
-This sketch shows the main interface of the application as the vehicles self-drives itself to have the passenger wearing the headset feel more comfortable while in an automated vehicle.  
+</p> This sketch shows the main interface of the application as the vehicles self-drives itself to have the passenger wearing the headset feel more comfortable while in an automated vehicle.  
 
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%202.png" width="40%"/>
-</p> 
-This sketch shows a roundabout, which is a potential obstacle.   
+</p> This sketch shows a roundabout, which is a potential obstacle.   
 
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%203.png" width="40%"/>
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%204.png" width="40%"/>
-</p> 
-These sketches shows a left turn and a right turn for the interface to choose which path to go via gestures.   
+</p> These sketches shows a left turn and a right turn for the interface to choose which path to go via gestures.   
 
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%207.png" width="40%"/>
-</p> 
+</p> This sketches showcases a piece of scenery shown in the CARRS-Q simulator where there was part of a beach and railings near it, so I tried replicating this to see how it looked, when I thought that the application would be used in conjunction with eh simulator. 
 
-This sketches showcases a piece of scenery shown in the CARRS-Q simulator where there was part of a beach and railings near it, so I tried replicating this to see how it looked, when I thought that the application would be used in conjunction with eh simulator. 
+<p align="left">
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2011.png" width="40%"/>
+</p> Left turn sketch again, which leads to. 
+ 
+<p align="left">
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2012.png" width="40%"/>
+</p> Wheel Glow to showcase turning effect. 
+ 
+<p align="left">
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2013.png" width="40%"/>
+</p> Wheel Glow the left turn. 
+ 
+<p align="left">
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2014.png" width="40%"/>
+</p> Wheel Grow after the turn. 
+ 
+<p align="left">
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2015.png" width="40%"/>
+</p> Wheel and light Glow for the left turn. 
+ 
+<p align="left">
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2016.png" width="40%"/>
+</p> Wheel and light Glow for the right turn. 
+
 
 <br />
 <br />
