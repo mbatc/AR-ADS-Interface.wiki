@@ -69,6 +69,13 @@ Here are some sketches that showcase what the application looks like.
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2025.png" width="40%"/>
 </p> Obstacle detection, if the obstacle far away, the rectangle/circle will shrink.  
 
+<p align="left">
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2029.png" width="40%"/>
+</p> Far car detection. 
+ 
+<p align="left">
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2030.png" width="40%"/>
+</p> Close car detection. 
 
 <br />
 <br />
