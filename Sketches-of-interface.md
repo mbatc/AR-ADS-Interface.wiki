@@ -105,43 +105,43 @@ Here are some sketches that showcase what the application looks like.
  
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2051.png" width="40%"/>
-</p> Stop animation
+</p> Stop animation for when the vehicle stops.
 
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2052.png" width="40%"/>
-</p> Wait animation
+</p> Wait animation for something similar to the yellow traffic light, wait to stop. 
 
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2053.png" width="40%"/>
-</p> Go animation
+</p> Go animation for when the vehicle continues after stopping. 
 
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2054.png" width="40%"/>
-</p> Left turn animation
+</p> Left turn animation for turning left where it shoots projectiles out. 
 
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2055.png" width="40%"/>
-</p> Right turn animation
+</p> Right turn animation for turning right where it shoots projectiles out. 
 
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2056.png" width="40%"/>
-</p> U-turn animation
+</p> U-turn animation for approaching a U-Turn. 
 
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2057.png" width="40%"/>
-</p> Indicating animation
+</p> Indicating animation for deciding whether the vehicle turns left or right. 
 
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2058.png" width="40%"/>
-</p> Left indicating
+</p> Left indicating turn animation. 
 
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2059.png" width="40%"/>
-</p> Right indicating
+</p> Right indicating turn animation. 
 
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2060.png" width="40%"/>
-</p> Reverse animation
+</p> Reverse animation for the car going backwards. 
 
 <br />
 <br />
