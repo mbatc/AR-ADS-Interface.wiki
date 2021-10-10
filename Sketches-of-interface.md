@@ -1,5 +1,5 @@
 Here are some sketches that showcase what the application looks like. 
 
 <p align="center">
-  <img src="https://drive.google.com/file/d/1WbNxGYxoGH96MlXBF4-Sm6Kj0sBn00IH/view" width="50%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/WikiAssets/Docs/img/Sketches/Updated Interface Sketch 1.png" width="50%"/>
 </p>
