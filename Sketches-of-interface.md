@@ -1,5 +1,5 @@
 Here are some sketches that showcase what the application looks like. 
 
-<p align="center">
+<p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%201.png" width="40%"/>
-</p>
+</p> This sketch shows the main interface of the application as the vehicles self-drives itself to have the passenger wearing the headset feel more comfortable while in an automated vehicle.  
