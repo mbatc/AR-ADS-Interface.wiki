@@ -105,34 +105,43 @@ Here are some sketches that showcase what the application looks like.
  
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2051.png" width="40%"/>
-</p> 
+</p> Stop animation
+
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2052.png" width="40%"/>
-</p> 
+</p> Wait animation
+
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2053.png" width="40%"/>
-</p> 
+</p> Go animation
+
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2054.png" width="40%"/>
-</p> 
+</p> Left turn animation
+
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2055.png" width="40%"/>
-</p> 
+</p> Right turn animation
+
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2056.png" width="40%"/>
-</p> 
+</p> U-turn animation
+
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2057.png" width="40%"/>
-</p> 
+</p> Indicating animation
+
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2058.png" width="40%"/>
-</p> 
+</p> Left indicating
+
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2059.png" width="40%"/>
-</p> 
+</p> Right indicating
+
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2060.png" width="40%"/>
-</p> 
+</p> Reverse animation
 
 <br />
 <br />
