@@ -10,3 +10,4 @@ The goal of this project is to develop a design and prototype of a working HMI w
 * [Overview](https://github.com/mbatc/AR-ADS-Interface/wiki/Design-Overview)
 * [Web Interface](https://github.com/mbatc/AR-ADS-Interface/wiki/Web-Interface)
   * [Gestures](https://github.com/mbatc/AR-ADS-Interface/wiki/Web-Interface-Gestures)
+* [Sketches of Interface](https://github.com/mbatc/AR-ADS-Interface/wiki/Sketches-of-interface)
