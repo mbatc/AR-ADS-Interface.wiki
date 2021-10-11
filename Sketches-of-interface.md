@@ -64,12 +64,9 @@ Here are some sketches that showcase what the application looks like.
 </p> Obstacle detection, if the obstacle far away, the rectangle/circle will shrink.  
 
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2029.png" width="50%"/>
-</p> Far car detection. 
- 
-<p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2030.png" width="50%"/>
-</p> Close car detection. 
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2029.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2030.png" width="40%"/>
+</p> Far car detection and Close car detection. 
 
 ## Traffic Light Sketches
  
@@ -104,12 +101,9 @@ Here are some sketches that showcase what the application looks like.
 </p> Go animation for when the vehicle continues after stopping. 
 
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2054.png" width="50%"/>
-</p> Left turn animation for turning left where it shoots projectiles out. 
-
-<p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2055.png" width="50%"/>
-</p> Right turn animation for turning right where it shoots projectiles out. 
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2054.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2055.png" width="40%"/>
+</p> Left and Right turn animation for turning the specific direction where it shoots projectiles out. 
 
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2056.png" width="50%"/>
@@ -120,12 +114,9 @@ Here are some sketches that showcase what the application looks like.
 </p> Indicating animation for deciding whether the vehicle turns left or right. 
 
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2058.png" width="50%"/>
-</p> Left indicating turn animation. 
-
-<p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2059.png" width="50%"/>
-</p> Right indicating turn animation. 
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2058.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2059.png" width="40%"/>
+</p> Left and Right indicating turn animation. 
 
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2060.png" width="50%"/>
