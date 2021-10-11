@@ -3,144 +3,144 @@ Here are some sketches that showcase what the application looks like.
 ## Main Sketches
 
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%201.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%201.png" width="50%"/>
 </p> This sketch shows the main interface of the application as the vehicles self-drives itself to have the passenger wearing the headset feel more comfortable while in an automated vehicle.  
 
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%202.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%202.png" width="50%"/>
 </p> This sketch shows a roundabout, which is a potential obstacle.   
 
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%203.png" width="40%"/>
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%204.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%203.png" width="50%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%204.png" width="50%"/>
 </p> These sketches shows a left turn and a right turn for the interface to choose which path to go via gestures.   
 
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%207.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%207.png" width="50%"/>
 </p> This sketches showcases a piece of scenery shown in the CARRS-Q simulator where there was part of a beach and railings near it, so I tried replicating this to see how it looked, when I thought that the application would be used in conjunction with the simulator. 
 
 ## Glow Sketches
 
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2011.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2011.png" width="50%"/>
 </p> Left turn sketch again, which leads to 
  
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2012.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2012.png" width="50%"/>
 </p> a yellow wheel glow to showcase turning effect. 
  
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2013.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2013.png" width="50%"/>
 </p> Wheel Glow during a left turn. 
  
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2014.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2014.png" width="50%"/>
 </p> Wheel Grow after the left turn. 
  
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2015.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2015.png" width="50%"/>
 </p> Wheel and light Glow for the left turn. 
  
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2016.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2016.png" width="50%"/>
 </p> Wheel and light Glow for the right turn. 
 
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2017.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2017.png" width="50%"/>
 </p> Right Turn Glow. 
  
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2018.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2018.png" width="50%"/>
 </p> Left Turn Glow. 
  
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2019.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2019.png" width="50%"/>
 </p> Stop Glow. 
  
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2020.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2020.png" width="50%"/>
 </p> Go Glow. 
 
 ## Detection Sketches
  
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2023.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2023.png" width="50%"/>
 </p> Obstacle detection, if the obstacle is in the middle of the application’s view, a circle will be around it. 
  
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2024.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2024.png" width="50%"/>
 </p> Obstacle detection, if the obstacle is left or right of the application’s view, a rectangle will be around it. 
  
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2025.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2025.png" width="50%"/>
 </p> Obstacle detection, if the obstacle far away, the rectangle/circle will shrink.  
 
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2029.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2029.png" width="50%"/>
 </p> Far car detection. 
  
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2030.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2030.png" width="50%"/>
 </p> Close car detection. 
 
 ## Traffic Light Sketches
  
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2031.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2031.png" width="50%"/>
 </p> Traffic Light, a model to be used for showing that the gestures are recognised so the passenger knows what is going on. 
  
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2032.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2032.png" width="50%"/>
 </p> Traffic Light Roundabout Turn, go/U-turn gesture. 
  
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2033.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2033.png" width="50%"/>
 </p> Traffic Light Warning, obstacle in the way, preparing to stop. 
  
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2034.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2034.png" width="50%"/>
 </p> Traffic Light Stop, stop gesture. 
 
 ## X-Wing Sketches
  
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2051.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2051.png" width="50%"/>
 </p> Stop animation for when the vehicle stops.
 
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2052.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2052.png" width="50%"/>
 </p> Wait animation for something similar to the yellow traffic light, wait to stop. 
 
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2053.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2053.png" width="50%"/>
 </p> Go animation for when the vehicle continues after stopping. 
 
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2054.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2054.png" width="50%"/>
 </p> Left turn animation for turning left where it shoots projectiles out. 
 
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2055.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2055.png" width="50%"/>
 </p> Right turn animation for turning right where it shoots projectiles out. 
 
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2056.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2056.png" width="50%"/>
 </p> U-turn animation for approaching a U-Turn. 
 
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2057.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2057.png" width="50%"/>
 </p> Indicating animation for deciding whether the vehicle turns left or right. 
 
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2058.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2058.png" width="50%"/>
 </p> Left indicating turn animation. 
 
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2059.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2059.png" width="50%"/>
 </p> Right indicating turn animation. 
 
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2060.png" width="40%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2060.png" width="50%"/>
 </p> Reverse animation for the car going backwards. 
 
 <br />
