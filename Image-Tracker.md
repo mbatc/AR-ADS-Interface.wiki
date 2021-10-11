@@ -1,1 +1,0 @@
-TODO // Outline steps of setting up the image tracker
