@@ -11,7 +11,7 @@ Here are some sketches that showcase what the application looks like.
 </p> This sketch shows a roundabout, which is a potential obstacle.   
 
 <p align="left">
-  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%203.png" width="40"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%203.png" width="40%"/>
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%204.png" width="40%"/>
 </p> These sketches shows a left turn and a right turn for the interface to choose which path to go via gestures.   
 
