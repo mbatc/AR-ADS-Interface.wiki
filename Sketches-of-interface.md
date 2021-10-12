@@ -90,15 +90,15 @@ Here are some sketches that showcase what the application looks like.
  
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2051.png" width="50%"/>
-</p> Stop animation for when the vehicle stops.
+</p> Stop animation for when the vehicle stops showing it pointing down to denote stopping.
 
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2052.png" width="50%"/>
-</p> Wait animation for something similar to the yellow traffic light, wait to stop. 
+</p> Wait animation for something similar to the yellow traffic light, wait to stop. This is done by having the X-Wing fly down and entering the stop animation. 
 
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2053.png" width="50%"/>
-</p> Go animation for when the vehicle continues after stopping. 
+</p> Go animation for when the vehicle continues after stopping as it flies up to resemble a start-up flight. 
 
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2054.png" width="40%"/>
@@ -107,20 +107,20 @@ Here are some sketches that showcase what the application looks like.
 
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2056.png" width="50%"/>
-</p> U-turn animation for approaching a U-Turn. 
+</p> U-turn animation for approaching a U-Turn where it spins around (Aileron Roll). 
 
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2057.png" width="50%"/>
-</p> Indicating animation for deciding whether the vehicle turns left or right. 
+</p> Indicating animation for deciding whether the vehicle turns left or right where it spins left or right to decide where it goes. 
 
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2058.png" width="40%"/>
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2059.png" width="40%"/>
-</p> Left and Right indicating turn animation. 
+</p> Left and Right indicating turn animation where the X-Wing moves and turns either left or right. 
 
 <p align="left">
   <img src="https://github.com/mbatc/AR-ADS-Interface/blob/f65524768e03196db7649e4b0a546c0b5db015ba/Docs/img/Sketches/Updated%20Interface%20Sketch%2060.png" width="50%"/>
-</p> Reverse animation for the car going backwards. 
+</p> Reverse animation for the car going backwards where the X-Wing turns around. 
 
 <br />
 <br />
