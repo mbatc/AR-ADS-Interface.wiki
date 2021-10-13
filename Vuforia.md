@@ -1,3 +1,4 @@
-[TODO] Describe usage
+Places a mesh over the dashboard of a car in the real world with the use of an image tracker. This mesh will be used to help place the HMI around a car dashboard as the Hololens is incapable of registering the dashboard by itself.
 
 ## Image Tracker
+For a mesh to be placed on the dashboard, a image tracker needs to be added to the scene. The mesh of the dashboard should be added as a child of the image tracker. Align the dashboard so that the image tracker should align with a copy of the image in real life. 
