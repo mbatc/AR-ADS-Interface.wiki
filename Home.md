@@ -12,4 +12,4 @@ The goal of this project is to develop a design and prototype of a working HMI w
 * [[Web Interface |Web-Interface]]
   * [[Gestures |Web-Interface-Gestures]]
 * [[Vuforia |Vuforia]]
-* [[FAQ |FAQ]]
+* [[FAQ |FAQ-and-Troubleshooting]]
