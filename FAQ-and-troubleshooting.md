@@ -1,5 +1,3 @@
-# FAQ and Troubleshooting
-
 ## Head Tracking isn't working
 
 If the application does not appear to have head tracking, that is, the scene appears to move with your head, regardless of position or orientation, it may be because the Mixed Reality Toolkit configuration is incorrect.
