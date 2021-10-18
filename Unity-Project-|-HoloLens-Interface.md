@@ -15,7 +15,7 @@ The two sample interfaces serve as examples of what types of interfaces can be c
 This interface uses a basic [Toggle Gesture]() to enable and disable objects.
 
 <p align="center">
-  <img src="../blob/main/Docs/img/Overview-Gesture-WebService.PNG" width="50%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/main/Docs/img/traffic-light-interface.PNG" width="50%"/>
 </p>
 
 ### [X-WingInterface](../blob/main/UnityProject/Assets/ADS-Simulator/Scenes/X-WingInterface.scene)
@@ -23,6 +23,6 @@ This interface uses a basic [Toggle Gesture]() to enable and disable objects.
 This interface uses a [Event Gesture]() to control Unity's animation systems. This is used to play various animations on the X-Wing based on the gesture inputs.
 
 <p align="center">
-  <img src="../blob/main/Docs/img/Overview-Gesture-WebService.PNG" width="50%"/>
+  <img src="https://github.com/mbatc/AR-ADS-Interface/blob/main/Docs/img/x-wing-interface.PNG" width="50%"/>
 </p>
 
